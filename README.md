@@ -14,7 +14,7 @@
 
 <p>
   <!-- CAMBIAR: URL de tu portafolio en Vercel -->
-  <a href="https://TU-PORTAFOLIO.vercel.app"><img src="https://img.shields.io/badge/Portafolio-A3E635?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="Portafolio" /></a>
+  <a href="https://www.luisroque.cl"><img src="https://img.shields.io/badge/Portafolio-A3E635?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/roque-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <!-- CAMBIAR: tu correo -->
   <a href="mailto:TU-CORREO@ejemplo.com"><img src="https://img.shields.io/badge/Email-1f2937?style=for-the-badge&logo=gmail&logoColor=A3E635" alt="Email" /></a>
