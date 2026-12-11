@@ -38,9 +38,6 @@ Soy **RØQUE**, desarrollador **Full Stack** que construye aplicaciones web comp
 - 💼 **Disponible para trabajar**, remoto o presencial
 
 </td>
-<td width="40%" valign="top">
-
-</td>
 </tr>
 </table>
 
