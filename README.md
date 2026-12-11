@@ -40,17 +40,6 @@ Soy **RØQUE**, desarrollador **Full Stack** que construye aplicaciones web comp
 </td>
 <td width="40%" valign="top">
 
-```ts
-const roque = {
-  rol: "Full Stack Developer",
-  frontend: ["React", "TypeScript", "Tailwind"],
-  backend: ["Spring Boot", "Node", "FastAPI", "Django"],
-  datos: ["PostgreSQL", "MySQL", "MongoDB"],
-  devops: ["Docker", "Kubernetes", "OpenShift"],
-  disponible: true,
-};
-```
-
 </td>
 </tr>
 </table>
